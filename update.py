@@ -7,6 +7,12 @@ logging.basicConfig(level=logging.INFO, format="%(levelname)s: %(message)s")
 sourcesData = [
     {
         "parser": Parser.ALTSOURCE,
+        # ZFeed (知新) publishes its own AltStore source with screenshots and permissions.
+        "kwargs": {"filepath": "https://github.com/mcxen/ZFeed/releases/latest/download/altstore-source.json"},
+        "ids": ["com.mcxen.ZFeed"]
+    },
+    {
+        "parser": Parser.ALTSOURCE,
         "kwargs": {"filepath": "https://quarksources.github.io/quarksource.json"},
         "ids": ["com.louisanslow.record", "org.scummvm.scummvm"]
     },
