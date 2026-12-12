@@ -100,7 +100,12 @@ sourcesData = [
         "kwargs": {"filepath": "https://raw.githubusercontent.com/vcmi/vcmi-updates/master/altstore/altstore.json"},
         "ids": ["eu.vcmi.vcmiclient"],
         "getAllNews": True
-    }    
+    },
+    {
+        "parser": Parser.ALTSOURCE,
+        "kwargs": {"filepath": "https://stellio.ru/player_ios/source.json"},
+        "ids": ["offlinemusic.Stellio-Player"]
+    }
 ]
 alternateAppData = {
 
