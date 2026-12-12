@@ -1074,6 +1074,45 @@
         }
       ],
       "appID": "com.example.acela"
+    },
+    {
+      "name": "Stellio Player",
+      "bundleIdentifier": "offlinemusic.Stellio-Player",
+      "developerName": "Stellio",
+      "subtitle": "Music player with equalizer",
+      "version": "7.8.0",
+      "versionDate": "2026-12-06T12:17:26Z",
+      "downloadURL": "https://github.com/stelliosoft/stellio-faq/releases/download/player-7.8.0/StellioPlayer.ipa",
+      "localizedDescription": "Music player for the songs stored on your iPhone: Hi-Res playback, a parametric equalizer, lyrics and themes. Contains Firebase Analytics, no ads.",
+      "iconURL": "https://stellio.ru/assets/img/icons/ios_app_icon.png",
+      "tintColor": "5B4FD6",
+      "category": "entertainment",
+      "size": 48764100,
+      "screenshotURLs": [
+        "https://github.com/stelliosoft/stellio-faq/releases/download/player-7.8.0/screen1.png",
+        "https://github.com/stelliosoft/stellio-faq/releases/download/player-7.8.0/screen2.png",
+        "https://github.com/stelliosoft/stellio-faq/releases/download/player-7.8.0/screen3.png"
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSAppleMusicUsageDescription": "Play the songs on your iPhone with Stellio's equalizer and effects.",
+          "NSLocalNetworkUsageDescription": "Stellio uses the local network to find Chromecast devices and play your music on them.",
+          "NSPhotoLibraryAddUsageDescription": "Save the recap videos you share to your photos."
+        }
+      },
+      "appID": "offlinemusic.Stellio-Player",
+      "versions": [
+        {
+          "version": "7.8.0",
+          "buildVersion": "398",
+          "date": "2026-12-06T12:17:26Z",
+          "downloadURL": "https://github.com/stelliosoft/stellio-faq/releases/download/player-7.8.0/StellioPlayer.ipa",
+          "size": 48764100,
+          "minOSVersion": "18.5",
+          "md5": "a1e7b8b2237f5362cc962bb2a0e0620b"
+        }
+      ]
     }
   ],
   "news": [
