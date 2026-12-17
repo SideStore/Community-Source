@@ -100,7 +100,12 @@ sourcesData = [
         "kwargs": {"filepath": "https://raw.githubusercontent.com/vcmi/vcmi-updates/master/altstore/altstore.json"},
         "ids": ["eu.vcmi.vcmiclient"],
         "getAllNews": True
-    }    
+    },
+    {
+        "parser": Parser.ALTSOURCE,
+        "kwargs": {"filepath": "https://dl.projectexia.com/ios/altstore.json"},
+        "ids": ["com.projectexia.app"]
+    }
 ]
 alternateAppData = {
 

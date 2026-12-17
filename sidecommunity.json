@@ -1074,6 +1074,54 @@
         }
       ],
       "appID": "com.example.acela"
+    },
+    {
+      "beta": true,
+      "name": "Project Exia",
+      "bundleIdentifier": "com.projectexia.app",
+      "developerName": "Project Exia",
+      "subtitle": "Manga, anime, TV and movies",
+      "version": "1.8.0",
+      "versionDate": "2026-12-17T15:33:19-05:00",
+      "versionDescription": "Watch Together, Exia accounts that sync your library across iPhone, iPad, Mac, Apple TV and Android, subtitles that line themselves up with the dialogue, and new episode and chapter notifications.",
+      "downloadURL": "https://dl.projectexia.com/ios/Exia-1.8.0.ipa",
+      "localizedDescription": "Manga, anime, TV and movies in one app, with your own sources, downloads, tracking and Watch Together.\n\nExia ships with no content sources. You add your own repositories, Stremio addons and media servers.",
+      "iconURL": "https://dl.projectexia.com/ios/source/icon-2a40786214.png",
+      "tintColor": "FFFFFF",
+      "size": 94105063,
+      "screenshotURLs": [
+        "https://dl.projectexia.com/ios/source/iphone-1-read-and-watch-f17254c05f.jpg",
+        "https://dl.projectexia.com/ios/source/iphone-2-bring-your-own-library-ad1f4c1b2e.jpg",
+        "https://dl.projectexia.com/ios/source/iphone-3-for-your-eyes-only-f19e9ef90a.jpg",
+        "https://dl.projectexia.com/ios/source/iphone-4-customize-how-you-read-694de9dcc2.jpg",
+        "https://dl.projectexia.com/ios/source/iphone-5-picture-profiles-55eb7f7ca0.jpg",
+        "https://dl.projectexia.com/ios/source/iphone-6-equalizer-d492e878cf.jpg",
+        "https://dl.projectexia.com/ios/source/iphone-7-iphone-to-apple-tv-98280ead22.jpg"
+      ],
+      "category": "entertainment",
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {
+          "NSCameraUsageDescription": "Exia reads the QR code your VPN provider shows for a WireGuard configuration.",
+          "NSFaceIDUsageDescription": "Exia asks for Face ID before it opens when App Lock is on.",
+          "NSLocalNetworkUsageDescription": "Exia looks for Apple TVs, Chromecasts and other TVs on your network so you can play what you\u2019re watching on one, connects to your Plex, Jellyfin or Emby server at home, and sends manga to your e-reader.",
+          "NSMotionUsageDescription": "Exia uses your AirPods\u2019 head tracking to blur the screen while you look away from it, when Look-Away Blur is on.",
+          "NSPhotoLibraryAddUsageDescription": "Exia saves manga pages you choose to your photo library."
+        }
+      },
+      "versions": [
+        {
+          "version": "1.8.0",
+          "date": "2026-12-17T15:33:19-05:00",
+          "localizedDescription": "Watch Together, Exia accounts that sync your library across iPhone, iPad, Mac, Apple TV and Android, subtitles that line themselves up with the dialogue, and new episode and chapter notifications.",
+          "downloadURL": "https://dl.projectexia.com/ios/Exia-1.8.0.ipa",
+          "size": 94105063,
+          "sha256": "0f9f001cef82e7715a81d84afec6615caf8f6d7ef2422fc7c9284a818f5552c3",
+          "minOSVersion": "26.0"
+        }
+      ]
     }
   ],
   "news": [
