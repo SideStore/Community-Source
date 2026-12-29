@@ -100,7 +100,12 @@ sourcesData = [
         "kwargs": {"filepath": "https://raw.githubusercontent.com/vcmi/vcmi-updates/master/altstore/altstore.json"},
         "ids": ["eu.vcmi.vcmiclient"],
         "getAllNews": True
-    }    
+    },
+    {
+        "parser": Parser.GITHUB,
+        "kwargs": {"repo_author": "capbeard", "repo_name": "polaris"},
+        "ids": ["app.polaris.ios"]
+    }
 ]
 alternateAppData = {
 

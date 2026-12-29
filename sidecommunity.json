@@ -1074,6 +1074,39 @@
         }
       ],
       "appID": "com.example.acela"
+    },
+    {
+      "name": "Polaris",
+      "bundleIdentifier": "app.polaris.ios",
+      "developerName": "capbeard",
+      "subtitle": "Open-source app & sideload radar",
+      "version": "0.6.0",
+      "versionDate": "2026-12-28T15:37:00Z",
+      "downloadURL": "https://github.com/capbeard/polaris/releases/download/ipa-v0.6.0/polaris-v0.6.0-unsigned.ipa",
+      "localizedDescription": "Polaris helps you discover open-source iOS apps and keep track of their releases. Browse a curated catalog, search GitHub live, add your own AltStore-format sources, favorite apps to watch for new versions, and hand downloads to the signer you already use. Zero backend and no account: favorites, sources and settings stay on your device. No ads, no tracking. Open source under AGPL-3.0.",
+      "iconURL": "https://polaris.finn199502.workers.dev/apple-touch-icon.png",
+      "tintColor": "E8B33D",
+      "category": "utilities",
+      "size": 2225886,
+      "screenshotURLs": [
+        "https://raw.githubusercontent.com/capbeard/polaris/main/docs/assets/preview.webp"
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "appID": "app.polaris.ios",
+      "versions": [
+        {
+          "version": "0.6.0",
+          "buildVersion": "23",
+          "date": "2026-12-28T15:37:00Z",
+          "downloadURL": "https://github.com/capbeard/polaris/releases/download/ipa-v0.6.0/polaris-v0.6.0-unsigned.ipa",
+          "size": 2225886,
+          "minOSVersion": "16.0",
+          "md5": "b3774ca83f290943461e96ef019448c9"
+        }
+      ]
     }
   ],
   "news": [
